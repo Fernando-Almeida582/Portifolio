@@ -7,8 +7,8 @@ type Project = {
   description: Translation;
   technologies: string;
   repository: string;
-  images: { src: string; alt: Translation }[];
-  demo?: { src: string; poster: string; title: Translation };
+  images: { src: Translation; alt: Translation }[];
+  demo?: { src: Translation; poster: Translation; title: Translation };
   downloads: { url: string; label: Translation }[];
 };
 
@@ -22,7 +22,7 @@ export const projects: Project[] = [
     },
     technologies: "C# · .NET · WPF · Rust · Win32",
     repository: github + "/MiniBar",
-    images: [{ src: "/projects/minibar.webp", alt: { pt: "MiniBar com capa, título e controles de reprodução em uma sessão de mídia de teste", en: "MiniBar showing cover art, track title, and playback controls in a test media session" } }],
+    images: [{ src: { pt: "/projects/minibar.webp", en: "/projects/minibar-en.webp" }, alt: { pt: "MiniBar com capa, título e controles de reprodução em uma sessão de mídia de teste", en: "MiniBar showing the track title, playback controls, and battery indicator in a test session" } }],
     downloads: [
       { url: github + "/MiniBar/releases/tag/v1.5.6", label: { pt: ".NET estável", en: ".NET stable" } },
       { url: github + "/MiniBar/releases/tag/v2.0.8", label: { pt: "Rust pré-release", en: "Rust pre-release" } },
@@ -38,8 +38,8 @@ export const projects: Project[] = [
     repository: github + "/anotador-de-tela",
     images: [],
     demo: {
-      src: "/projects/anotador-demo.mp4",
-      poster: "/projects/anotador-demo.webp",
+      src: { pt: "/projects/anotador-demo.mp4", en: "/projects/anotador-demo-en.mp4" },
+      poster: { pt: "/projects/anotador-demo.webp", en: "/projects/anotador-demo-en.webp" },
       title: { pt: "Demonstração de anotações em uma tela de exemplo", en: "Annotation demo on a sample screen" },
     },
     downloads: [{ url: github + "/anotador-de-tela/releases/latest", label: { pt: "Baixar para Windows", en: "Download for Windows" } }],
@@ -53,8 +53,8 @@ export const projects: Project[] = [
     technologies: "Dart · Flutter · Material Design",
     repository: github + "/XChat",
     images: [
-      { src: "/projects/xchat-list.webp", alt: { pt: "Lista de conversas do XChat com avatares e prévias de mensagens", en: "XChat conversation list with avatars and message previews" } },
-      { src: "/projects/xchat-chat.webp", alt: { pt: "Conversa no XChat com balões de mensagem e campo de texto", en: "XChat conversation with message bubbles and a text field" } },
+      { src: { pt: "/projects/xchat-list.webp", en: "/projects/xchat-list-en.webp" }, alt: { pt: "Lista de conversas do XChat com avatares e prévias de mensagens", en: "XChat conversation list with avatars and message previews" } },
+      { src: { pt: "/projects/xchat-chat.webp", en: "/projects/xchat-chat-en.webp" }, alt: { pt: "Conversa no XChat com balões de mensagem e campo de texto", en: "XChat conversation with message bubbles and a text field" } },
     ],
     downloads: [],
   },

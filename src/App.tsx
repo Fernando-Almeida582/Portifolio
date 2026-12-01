@@ -107,13 +107,13 @@ export default function App() {
                 <p className="mt-2 text-gray-300">{project.description[language]}</p>
                 {project.demo && (
                   <figure className="mt-4">
-                    <video controls muted playsInline preload="none" src={project.demo.src} poster={project.demo.poster} aria-label={project.demo.title[language]} className="aspect-video w-full rounded-lg border border-white/10" />
+                    <video key={project.demo.src[language]} controls muted playsInline preload="none" src={project.demo.src[language]} poster={project.demo.poster[language]} aria-label={project.demo.title[language]} className="aspect-video w-full rounded-lg border border-white/10" />
                     <figcaption className="mt-2 text-sm text-gray-400">{project.demo.title[language]}</figcaption>
                   </figure>
                 )}
                 {project.images.length > 0 && (
                   <div className={`mt-4 grid gap-3 ${project.images.length > 1 ? "grid-cols-2" : ""}`}>
-                    {project.images.map((image) => <img key={image.src} src={image.src} alt={image.alt[language]} loading="lazy" className="h-auto w-full max-w-xl rounded-lg border border-white/10" />)}
+                    {project.images.map((image) => <img key={image.src.pt} src={image.src[language]} alt={image.alt[language]} loading="lazy" className="h-auto w-full max-w-xl rounded-lg border border-white/10" />)}
                   </div>
                 )}
                 <p className="mt-4 text-sm text-blue-200">{project.technologies}</p>
