@@ -6,8 +6,7 @@ type Project = {
   featured?: boolean;
   description: Translation;
   technologies: string;
-  repository?: string;
-  repositoryPrivate?: Translation;
+  repository: string;
   images: { src: Translation; alt: Translation }[];
   demo?: { src: Translation; poster: Translation; title: Translation };
   downloads: { url: string; label: Translation }[];
@@ -53,7 +52,10 @@ export const projects: Project[] = [
     },
     technologies: "React · Vite · Firebase Authentication · Cloud Firestore",
     repository: github + "/minhas-despesas-web",
-    images: [],
+    images: [{
+      src: { pt: "/projects/despesas-web-pt.webp", en: "/projects/despesas-web-en.webp" },
+      alt: { pt: "Minhas Despesas Web com formulário, lista de gastos fictícios e total do mês", en: "Minhas Despesas Web showing the expense form, sample expenses, and monthly total" },
+    }],
     downloads: [],
   },
   {
@@ -63,8 +65,11 @@ export const projects: Project[] = [
       en: "Android and iOS app with expense entry, monthly filtering, and a history that syncs with the web version through the same account. Built with Flutter, Cubit, and Firebase.",
     },
     technologies: "Flutter · Dart · Cubit · Firebase Authentication · Cloud Firestore",
-    repositoryPrivate: { pt: "Código em repositório privado", en: "Source in a private repository" },
-    images: [],
+    repository: github + "/minhas-despesas-app",
+    images: [{
+      src: { pt: "/projects/despesas-app-pt.webp", en: "/projects/despesas-app-en.webp" },
+      alt: { pt: "Demonstração do app Flutter com resumo mensal, formulário e lista de despesas fictícias", en: "Flutter app demo showing the monthly summary, expense form, and sample expense list" },
+    }],
     downloads: [],
   },
   {
@@ -78,6 +83,21 @@ export const projects: Project[] = [
     images: [
       { src: { pt: "/projects/xchat-list.webp", en: "/projects/xchat-list-en.webp" }, alt: { pt: "Lista de conversas do XChat com avatares e prévias de mensagens", en: "XChat conversation list with avatars and message previews" } },
       { src: { pt: "/projects/xchat-chat.webp", en: "/projects/xchat-chat-en.webp" }, alt: { pt: "Conversa no XChat com balões de mensagem e campo de texto", en: "XChat conversation with message bubbles and a text field" } },
+    ],
+    downloads: [],
+  },
+  {
+    name: "SistemaOS",
+    featured: true,
+    description: {
+      pt: "Aplicativo desktop para Windows que organiza ordens de serviço, clientes, equipamentos e técnicos. Tem painel de acompanhamento, histórico de alterações, impressão de ordens e backups locais em SQLite.",
+      en: "Windows desktop app for managing work orders, customers, equipment, and technicians. It includes a dashboard, change history, printable service orders, and local SQLite backups.",
+    },
+    technologies: "C# · .NET · Windows Forms · SQLite",
+    repository: github + "/SistemaOS",
+    images: [
+      { src: { pt: "/projects/sistemaos-dashboard-pt.webp", en: "/projects/sistemaos-dashboard-en.webp" }, alt: { pt: "Dashboard do SistemaOS com indicadores e ordens de serviço fictícias", en: "SistemaOS dashboard with key figures and sample work orders" } },
+      { src: { pt: "/projects/sistemaos-orders-pt.webp", en: "/projects/sistemaos-orders-en.webp" }, alt: { pt: "Lista de ordens de serviço fictícias com cliente, equipamento, status e prioridade", en: "Sample work order list with customers, equipment, status, and priority" } },
     ],
     downloads: [],
   },

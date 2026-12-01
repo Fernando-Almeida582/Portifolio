@@ -112,8 +112,7 @@ export default function App() {
                 )}
                 <p className="mt-4 text-sm text-blue-200">{project.technologies}</p>
                 <div className="mt-auto flex flex-wrap gap-x-5 gap-y-2 pt-4">
-                  {project.repository && <a href={project.repository} target="_blank" rel="noopener noreferrer" className="portfolio-link">{copy.source} <span className="sr-only">{project.name}</span></a>}
-                  {project.repositoryPrivate && <span className="text-sm text-gray-400">{project.repositoryPrivate[language]}</span>}
+                  <a href={project.repository} target="_blank" rel="noopener noreferrer" className="portfolio-link">{copy.source} <span className="sr-only">{project.name}</span></a>
                   {project.downloads.map((item) => <a key={item.url} href={item.url} target="_blank" rel="noopener noreferrer" className="portfolio-link">{item.label[language]}</a>)}
                 </div>
               </article>
