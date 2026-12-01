@@ -92,19 +92,21 @@ export const projects: Project[] = [
     downloads: [],
   },
   {
-    name: "SistemaOS",
+    name: "Central de OS",
     featured: true,
     description: {
       pt: "Aplicativo desktop para Windows que organiza ordens de serviço, clientes, equipamentos e técnicos. Tem painel de acompanhamento, histórico de alterações, impressão de ordens e backups locais em SQLite.",
       en: "Windows desktop app for managing work orders, customers, equipment, and technicians. It includes a dashboard, change history, printable service orders, and local SQLite backups.",
     },
     technologies: "C# · .NET · Windows Forms · SQLite",
-    repository: github + "/SistemaOS",
+    repository: github + "/central-de-os",
     images: [
-      { src: { pt: "/projects/sistemaos-dashboard-pt.webp", en: "/projects/sistemaos-dashboard-en.webp" }, alt: { pt: "Dashboard do SistemaOS com indicadores e ordens de serviço fictícias", en: "SistemaOS dashboard with key figures and sample work orders" } },
+      { src: { pt: "/projects/sistemaos-dashboard-pt.webp", en: "/projects/sistemaos-dashboard-en.webp" }, alt: { pt: "Painel da Central de OS com indicadores e ordens de serviço fictícias", en: "Central de OS dashboard with key figures and sample work orders" } },
       { src: { pt: "/projects/sistemaos-orders-pt.webp", en: "/projects/sistemaos-orders-en.webp" }, alt: { pt: "Lista de ordens de serviço fictícias com cliente, equipamento, status e prioridade", en: "Sample work order list with customers, equipment, status, and priority" } },
     ],
-    downloads: [],
+    downloads: [
+      { url: github + "/central-de-os/releases/latest", label: { pt: "Baixar para Windows", en: "Download for Windows" } },
+    ],
   },
 ];
 
