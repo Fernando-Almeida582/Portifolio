@@ -77,6 +77,21 @@ export const projects: Project[] = [
     downloads: [],
   },
   {
+    name: "Meu Diário Alimentar",
+    featured: true,
+    description: {
+      pt: "Diário de refeições com interface Web em React e app Flutter. Permite registrar refeições manualmente ou revisar estimativas do Gemini antes de salvar, além de acompanhar calorias, proteínas, carboidratos e gorduras por período.",
+      en: "Food diary with a React web interface and a Flutter app. Log meals manually or review Gemini estimates before saving, and track calories, protein, carbs, and fat over time.",
+    },
+    technologies: "React · Vite · Flutter · Dart · Firebase · Gemini",
+    repository: github + "/meu-diario-alimentar",
+    images: [
+      { src: { pt: "/projects/diario-dashboard-pt.webp", en: "/projects/diario-dashboard-en.webp" }, alt: { pt: "Painel nutricional com refeições fictícias e progresso de metas", en: "Nutrition dashboard with sample meals and progress toward goals" } },
+      { src: { pt: "/projects/diario-chat-pt.webp", en: "/projects/diario-chat-en.webp" }, alt: { pt: "Chat com uma estimativa simulada para revisar antes de salvar", en: "Food chat showing a simulated estimate that can be reviewed before saving" } },
+    ],
+    downloads: [],
+  },
+  {
     name: "SistemaOS",
     featured: true,
     description: {
