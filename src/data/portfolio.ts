@@ -45,34 +45,6 @@ export const projects: Project[] = [
     downloads: [{ url: github + "/anotador-de-tela/releases/latest", label: { pt: "Baixar para Windows", en: "Download for Windows" } }],
   },
   {
-    name: "Minhas Despesas Web",
-    description: {
-      pt: "Aplicação React para registrar e editar despesas e acompanhar os totais por mês. O Firebase Authentication e o Cloud Firestore são compartilhados com o app Flutter, então a mesma conta acessa os mesmos registros.",
-      en: "React web app for recording and editing expenses and tracking monthly totals. It shares Firebase Authentication and Cloud Firestore with the Flutter app, so the same account can access the same records.",
-    },
-    technologies: "React · Vite · Firebase Authentication · Cloud Firestore",
-    repository: github + "/minhas-despesas-web",
-    images: [{
-      src: { pt: "/projects/despesas-web-pt.webp", en: "/projects/despesas-web-en.webp" },
-      alt: { pt: "Minhas Despesas Web com formulário, lista de gastos fictícios e total do mês", en: "Minhas Despesas Web showing the expense form, sample expenses, and monthly total" },
-    }],
-    downloads: [],
-  },
-  {
-    name: "Minhas Despesas App",
-    description: {
-      pt: "App para Android e iOS com cadastro de gastos, filtro por mês e histórico sincronizado com a versão Web pela mesma conta. Usa Flutter, Cubit e Firebase.",
-      en: "Android and iOS app with expense entry, monthly filtering, and a history that syncs with the web version through the same account. Built with Flutter, Cubit, and Firebase.",
-    },
-    technologies: "Flutter · Dart · Cubit · Firebase Authentication · Cloud Firestore",
-    repository: github + "/minhas-despesas-app",
-    images: [{
-      src: { pt: "/projects/despesas-app-pt.webp", en: "/projects/despesas-app-en.webp" },
-      alt: { pt: "Demonstração do app Flutter com resumo mensal, formulário e lista de despesas fictícias", en: "Flutter app demo showing the monthly summary, expense form, and sample expense list" },
-    }],
-    downloads: [],
-  },
-  {
     name: "XChat",
     description: {
       pt: "Protótipo de interface Flutter com lista de conversas e tela de mensagens, desenvolvido como estudo de componentização e responsividade.",
@@ -84,6 +56,24 @@ export const projects: Project[] = [
       { src: { pt: "/projects/xchat-list.webp", en: "/projects/xchat-list-en.webp" }, alt: { pt: "Lista de conversas do XChat com avatares e prévias de mensagens", en: "XChat conversation list with avatars and message previews" } },
       { src: { pt: "/projects/xchat-chat.webp", en: "/projects/xchat-chat-en.webp" }, alt: { pt: "Conversa no XChat com balões de mensagem e campo de texto", en: "XChat conversation with message bubbles and a text field" } },
     ],
+    downloads: [],
+  },
+  {
+    name: "Minhas Despesas",
+    featured: true,
+    description: {
+      pt: "Controle de despesas com interface Web em React e app Flutter para Android e iOS. A mesma conta permite registrar gastos, acompanhar totais mensais e acessar os registros sincronizados nas duas versões.",
+      en: "Expense tracker with a React web interface and a Flutter app for Android and iOS. One account lets users log expenses, track monthly totals, and access synced records across both versions.",
+    },
+    technologies: "React · Vite · Flutter · Dart · Cubit · Firebase Authentication · Cloud Firestore",
+    repository: github + "/minhas-despesas",
+    images: [{
+      src: { pt: "/projects/despesas-web-pt.webp", en: "/projects/despesas-web-en.webp" },
+      alt: { pt: "Minhas Despesas Web com formulário, lista de gastos fictícios e total do mês", en: "Minhas Despesas Web showing the expense form, sample expenses, and monthly total" },
+    }, {
+      src: { pt: "/projects/despesas-app-pt.webp", en: "/projects/despesas-app-en.webp" },
+      alt: { pt: "Demonstração do app Flutter com resumo mensal, formulário e lista de despesas fictícias", en: "Flutter app demo showing the monthly summary, expense form, and sample expense list" },
+    }],
     downloads: [],
   },
   {
