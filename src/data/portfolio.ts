@@ -14,8 +14,41 @@ type Project = {
 
 export const projects: Project[] = [
   {
-    name: "MiniBar",
+    name: "Minhas Despesas",
     featured: true,
+    description: {
+      pt: "Controle de despesas com interface Web em React e app Flutter para Android e iOS. A mesma conta permite registrar gastos, acompanhar totais mensais e acessar os registros sincronizados nas duas versões.",
+      en: "Expense tracker with a React web interface and a Flutter app for Android and iOS. One account lets users log expenses, track monthly totals, and access synced records across both versions.",
+    },
+    technologies: "React · Vite · Flutter · Dart · Cubit · Firebase Authentication · Cloud Firestore",
+    repository: github + "/minhas-despesas",
+    images: [{
+      src: { pt: "/projects/despesas-web-pt.webp", en: "/projects/despesas-web-en.webp" },
+      alt: { pt: "Minhas Despesas Web com formulário, lista de gastos fictícios e total do mês", en: "Minhas Despesas Web showing the expense form, sample expenses, and monthly total" },
+    }, {
+      src: { pt: "/projects/despesas-app-pt.webp", en: "/projects/despesas-app-en.webp" },
+      alt: { pt: "Demonstração do app Flutter com resumo mensal, formulário e lista de despesas fictícias", en: "Flutter app demo showing the monthly summary, expense form, and sample expense list" },
+    }],
+    downloads: [],
+  },
+  {
+    name: "Central de OS",
+    description: {
+      pt: "Aplicativo desktop para Windows que organiza ordens de serviço, clientes, equipamentos e técnicos. Tem painel de acompanhamento, histórico de alterações, impressão de ordens e backups locais em SQLite.",
+      en: "Windows desktop app for managing work orders, customers, equipment, and technicians. It includes a dashboard, change history, printable service orders, and local SQLite backups.",
+    },
+    technologies: "C# · .NET · Windows Forms · SQLite",
+    repository: github + "/central-de-os",
+    images: [
+      { src: { pt: "/projects/sistemaos-dashboard-pt.webp", en: "/projects/sistemaos-dashboard-en.webp" }, alt: { pt: "Painel da Central de OS com indicadores e ordens de serviço fictícias", en: "Central de OS dashboard with key figures and sample work orders" } },
+      { src: { pt: "/projects/sistemaos-orders-pt.webp", en: "/projects/sistemaos-orders-en.webp" }, alt: { pt: "Lista de ordens de serviço fictícias com cliente, equipamento, status e prioridade", en: "Sample work order list with customers, equipment, status, and priority" } },
+    ],
+    downloads: [
+      { url: github + "/central-de-os/releases/latest", label: { pt: "Baixar para Windows", en: "Download for Windows" } },
+    ],
+  },
+  {
+    name: "MiniBar",
     description: {
       pt: "Widget de mídia para a barra de tarefas do Windows, com controles de reprodução, letras sincronizadas e indicadores de bateria. O projeto inclui uma edição WPF e uma migração nativa para Rust.",
       en: "Windows taskbar media widget with playback controls, synchronized lyrics, and battery indicators. Includes a WPF edition and a native Rust port.",
@@ -27,6 +60,21 @@ export const projects: Project[] = [
       { url: github + "/MiniBar/releases/tag/v1.5.6", label: { pt: ".NET estável", en: ".NET stable" } },
       { url: github + "/MiniBar/releases/tag/v2.0.8", label: { pt: "Rust pré-release", en: "Rust pre-release" } },
     ],
+  },
+  {
+    name: "Meu Diário Alimentar",
+    featured: true,
+    description: {
+      pt: "Diário de refeições com interface Web em React e app Flutter. Permite registrar refeições manualmente ou revisar estimativas do Gemini antes de salvar, além de acompanhar calorias, proteínas, carboidratos e gorduras por período.",
+      en: "Food diary with a React web interface and a Flutter app. Log meals manually or review Gemini estimates before saving, and track calories, protein, carbs, and fat over time.",
+    },
+    technologies: "React · Vite · Flutter · Dart · Firebase · Gemini",
+    repository: github + "/meu-diario-alimentar",
+    images: [
+      { src: { pt: "/projects/diario-dashboard-pt.webp", en: "/projects/diario-dashboard-en.webp" }, alt: { pt: "Painel nutricional com refeições fictícias e progresso de metas", en: "Nutrition dashboard with sample meals and progress toward goals" } },
+      { src: { pt: "/projects/diario-chat-pt.webp", en: "/projects/diario-chat-en.webp" }, alt: { pt: "Chat com uma estimativa simulada para revisar antes de salvar", en: "Food chat showing a simulated estimate that can be reviewed before saving" } },
+    ],
+    downloads: [],
   },
   {
     name: "Anotador de Tela",
@@ -57,56 +105,6 @@ export const projects: Project[] = [
       { src: { pt: "/projects/xchat-chat.webp", en: "/projects/xchat-chat-en.webp" }, alt: { pt: "Conversa no XChat com balões de mensagem e campo de texto", en: "XChat conversation with message bubbles and a text field" } },
     ],
     downloads: [],
-  },
-  {
-    name: "Minhas Despesas",
-    featured: true,
-    description: {
-      pt: "Controle de despesas com interface Web em React e app Flutter para Android e iOS. A mesma conta permite registrar gastos, acompanhar totais mensais e acessar os registros sincronizados nas duas versões.",
-      en: "Expense tracker with a React web interface and a Flutter app for Android and iOS. One account lets users log expenses, track monthly totals, and access synced records across both versions.",
-    },
-    technologies: "React · Vite · Flutter · Dart · Cubit · Firebase Authentication · Cloud Firestore",
-    repository: github + "/minhas-despesas",
-    images: [{
-      src: { pt: "/projects/despesas-web-pt.webp", en: "/projects/despesas-web-en.webp" },
-      alt: { pt: "Minhas Despesas Web com formulário, lista de gastos fictícios e total do mês", en: "Minhas Despesas Web showing the expense form, sample expenses, and monthly total" },
-    }, {
-      src: { pt: "/projects/despesas-app-pt.webp", en: "/projects/despesas-app-en.webp" },
-      alt: { pt: "Demonstração do app Flutter com resumo mensal, formulário e lista de despesas fictícias", en: "Flutter app demo showing the monthly summary, expense form, and sample expense list" },
-    }],
-    downloads: [],
-  },
-  {
-    name: "Meu Diário Alimentar",
-    featured: true,
-    description: {
-      pt: "Diário de refeições com interface Web em React e app Flutter. Permite registrar refeições manualmente ou revisar estimativas do Gemini antes de salvar, além de acompanhar calorias, proteínas, carboidratos e gorduras por período.",
-      en: "Food diary with a React web interface and a Flutter app. Log meals manually or review Gemini estimates before saving, and track calories, protein, carbs, and fat over time.",
-    },
-    technologies: "React · Vite · Flutter · Dart · Firebase · Gemini",
-    repository: github + "/meu-diario-alimentar",
-    images: [
-      { src: { pt: "/projects/diario-dashboard-pt.webp", en: "/projects/diario-dashboard-en.webp" }, alt: { pt: "Painel nutricional com refeições fictícias e progresso de metas", en: "Nutrition dashboard with sample meals and progress toward goals" } },
-      { src: { pt: "/projects/diario-chat-pt.webp", en: "/projects/diario-chat-en.webp" }, alt: { pt: "Chat com uma estimativa simulada para revisar antes de salvar", en: "Food chat showing a simulated estimate that can be reviewed before saving" } },
-    ],
-    downloads: [],
-  },
-  {
-    name: "Central de OS",
-    featured: true,
-    description: {
-      pt: "Aplicativo desktop para Windows que organiza ordens de serviço, clientes, equipamentos e técnicos. Tem painel de acompanhamento, histórico de alterações, impressão de ordens e backups locais em SQLite.",
-      en: "Windows desktop app for managing work orders, customers, equipment, and technicians. It includes a dashboard, change history, printable service orders, and local SQLite backups.",
-    },
-    technologies: "C# · .NET · Windows Forms · SQLite",
-    repository: github + "/central-de-os",
-    images: [
-      { src: { pt: "/projects/sistemaos-dashboard-pt.webp", en: "/projects/sistemaos-dashboard-en.webp" }, alt: { pt: "Painel da Central de OS com indicadores e ordens de serviço fictícias", en: "Central de OS dashboard with key figures and sample work orders" } },
-      { src: { pt: "/projects/sistemaos-orders-pt.webp", en: "/projects/sistemaos-orders-en.webp" }, alt: { pt: "Lista de ordens de serviço fictícias com cliente, equipamento, status e prioridade", en: "Sample work order list with customers, equipment, status, and priority" } },
-    ],
-    downloads: [
-      { url: github + "/central-de-os/releases/latest", label: { pt: "Baixar para Windows", en: "Download for Windows" } },
-    ],
   },
 ];
 
