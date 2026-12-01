@@ -70,8 +70,14 @@ export default function App() {
           <aside className="portfolio-card">
             <h2 className="text-xl font-semibold">{copy.highlightsLabel}</h2>
             <ul className="mt-4 space-y-4 text-gray-300">
-              {copy.highlights.map((highlight) => <li key={highlight} className="border-l-2 border-blue-500 pl-4">{highlight}</li>)}
+              {copy.highlights.map(([title, description]) => (
+                <li key={title} className="border-l-2 border-blue-500 pl-4">
+                  <strong className="block font-semibold text-white">{title}</strong>
+                  <p className="mt-1 text-sm leading-relaxed">{description}</p>
+                </li>
+              ))}
             </ul>
+            <a href="#experience" className="portfolio-link mt-5 inline-block text-sm">{copy.seeExperience}</a>
           </aside>
         </section>
 

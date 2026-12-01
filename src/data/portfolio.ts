@@ -112,8 +112,13 @@ export const content = {
     download: "Baixar currículo",
     resumeFilename: "Fernando Almeida - Currículo.pdf",
     seeProjects: "Ver projetos",
-    highlightsLabel: "Destaques profissionais",
-    highlights: ["Publicação de um app financeiro na Google Play", "Liderança de uma equipe de duas pessoas em QA", "Apps com cache e sincronização em segundo plano"],
+    highlightsLabel: "Entregas em destaque",
+    highlights: [
+      ["Operações de campo com conexão instável", "Implementei armazenamento local e sincronização em segundo plano em um app Flutter para ordens de serviço, inspeções e inventário."],
+      ["Escrita com IA no navegador", "Implementei suporte a DOM e Shadow DOM para aplicar sugestões de escrita diretamente em campos editáveis de aplicações web."],
+      ["Liderança de QA e automação", "Liderei uma equipe de duas pessoas e automatizei testes web, mobile e de API com Cypress, Moropo e Postman."],
+    ],
+    seeExperience: "Ver experiência",
     experienceLabel: "Experiência",
     experience: [
       {
@@ -162,8 +167,13 @@ export const content = {
     download: "Download résumé",
     resumeFilename: "Fernando Almeida - Resume.pdf",
     seeProjects: "View projects",
-    highlightsLabel: "Career highlights",
-    highlights: ["Published a financial app on Google Play", "Led a two-person QA team", "Built apps with caching and background sync"],
+    highlightsLabel: "Selected work",
+    highlights: [
+      ["Field operations with unreliable connectivity", "Implemented local storage and background sync in a Flutter app for work orders, inspections, and inventory."],
+      ["AI writing assistance in the browser", "Implemented DOM and Shadow DOM support to apply writing suggestions directly in editable fields across web applications."],
+      ["QA leadership and automation", "Led a two-person QA team and automated web, mobile, and API testing with Cypress, Moropo, and Postman."],
+    ],
+    seeExperience: "View experience",
     experienceLabel: "Experience",
     experience: [
       {
