@@ -82,8 +82,10 @@ export default function App() {
               <article className="portfolio-card" key={company}>
                 <h3>{company} <span className="font-normal text-gray-300">· {role}</span></h3>
                 <p className="mt-1 text-sm text-blue-200">{date}</p>
-                <ul className="mt-4 list-disc space-y-2 pl-5 text-gray-300">
-                  {bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
+                <ul className="mt-4 list-disc space-y-3 pl-5 text-gray-300">
+                  {bullets.map(([topic, description]) => (
+                    <li key={topic}><strong className="font-semibold text-white">{topic}.</strong> {description}</li>
+                  ))}
                 </ul>
               </article>
             ))}
