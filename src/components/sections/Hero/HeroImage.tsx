@@ -7,6 +7,7 @@ import {
   SiReact,
   SiTypescript,
 } from "react-icons/si";
+import { githubProfile } from "../../../data/social";
 
 export default function HeroImage() {
   return (
@@ -73,7 +74,7 @@ export default function HeroImage() {
 
             <div className="flex items-center gap-3 text-white ">
               <SiGithub size={18} />
-              github.com/fhcalmeida
+              {new URL(githubProfile).hostname + new URL(githubProfile).pathname}
             </div>
           </div>
 

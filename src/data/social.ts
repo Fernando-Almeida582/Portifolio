@@ -1,10 +1,12 @@
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 
+export const githubProfile = "https://github.com/Fernando-Almeida582";
+
 export const socialLinks = [
   {
     icon: FaGithub,
-    href: "https://github.com/Fernando-Almeida582",
+    href: githubProfile,
     label: "GitHub",
   },
   {
