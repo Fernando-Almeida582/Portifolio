@@ -6,7 +6,8 @@ type Project = {
   featured?: boolean;
   description: Translation;
   technologies: string;
-  repository: string;
+  repository?: string;
+  repositoryPrivate?: Translation;
   images: { src: Translation; alt: Translation }[];
   demo?: { src: Translation; poster: Translation; title: Translation };
   downloads: { url: string; label: Translation }[];
@@ -43,6 +44,28 @@ export const projects: Project[] = [
       title: { pt: "Demonstração de anotações em uma tela de exemplo", en: "Annotation demo on a sample screen" },
     },
     downloads: [{ url: github + "/anotador-de-tela/releases/latest", label: { pt: "Baixar para Windows", en: "Download for Windows" } }],
+  },
+  {
+    name: "Minhas Despesas Web",
+    description: {
+      pt: "Aplicação React para registrar e editar despesas e acompanhar os totais por mês. O Firebase Authentication e o Cloud Firestore são compartilhados com o app Flutter, então a mesma conta acessa os mesmos registros.",
+      en: "React web app for recording and editing expenses and tracking monthly totals. It shares Firebase Authentication and Cloud Firestore with the Flutter app, so the same account can access the same records.",
+    },
+    technologies: "React · Vite · Firebase Authentication · Cloud Firestore",
+    repository: github + "/minhas-despesas-web",
+    images: [],
+    downloads: [],
+  },
+  {
+    name: "Minhas Despesas App",
+    description: {
+      pt: "App para Android e iOS com cadastro de gastos, filtro por mês e histórico sincronizado com a versão Web pela mesma conta. Usa Flutter, Cubit e Firebase.",
+      en: "Android and iOS app with expense entry, monthly filtering, and a history that syncs with the web version through the same account. Built with Flutter, Cubit, and Firebase.",
+    },
+    technologies: "Flutter · Dart · Cubit · Firebase Authentication · Cloud Firestore",
+    repositoryPrivate: { pt: "Código em repositório privado", en: "Source in a private repository" },
+    images: [],
+    downloads: [],
   },
   {
     name: "XChat",
