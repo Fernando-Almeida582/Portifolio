@@ -12,6 +12,10 @@ export const navigation = [
     href: "#skills",
   },
   {
+    label: "Projetos",
+    href: "#projects",
+  },
+  {
     label: "Contato",
     href: "#contact",
   },
