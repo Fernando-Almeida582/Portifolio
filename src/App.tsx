@@ -63,7 +63,7 @@ export default function App() {
             <p className="mt-5 text-xl font-semibold text-blue-200 sm:text-2xl">{copy.role}</p>
             <p className="mt-5 max-w-xl leading-relaxed text-gray-300">{copy.intro}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href={`/resumes/fernando-almeida-${language}.pdf`} download={copy.resumeFilename} className="portfolio-button bg-blue-600 hover:bg-blue-500">{copy.download}</a>
+              <a href={`/resumes/${encodeURIComponent(copy.resumeFilename)}`} download={copy.resumeFilename} className="portfolio-button bg-blue-600 hover:bg-blue-500">{copy.download}</a>
               <a href="#projects" className="portfolio-button">{copy.seeProjects}</a>
             </div>
           </div>
