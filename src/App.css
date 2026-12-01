@@ -21,6 +21,9 @@
 .portfolio-link {
   @apply font-medium text-blue-300 underline decoration-blue-300/50 underline-offset-4 hover:text-white;
 }
+.portfolio-language {
+  padding-inline-end: 2.75rem;
+}
 #home {
   scroll-margin-top: 8rem;
 }

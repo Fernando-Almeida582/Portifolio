@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { ChevronDown } from "lucide-react";
 import Background from "./components/layout/Background/Background";
 import { socialLinks } from "./data/social";
 import { content, projects } from "./data/portfolio";
@@ -40,15 +41,18 @@ export default function App() {
           <nav aria-label={copy.navigation} className="order-last flex w-full flex-wrap gap-x-4 gap-y-2 text-sm text-gray-300 sm:order-none sm:w-auto">
             {links.map(([id, label]) => <a key={id} href={`#${id}`} className="hover:text-blue-300">{label}</a>)}
           </nav>
-          <select
-            aria-label={isEnglish ? "Site language" : "Idioma do site"}
-            value={language}
-            onChange={(event) => changeLanguage(event.currentTarget.value === "en" ? "en" : "pt")}
-            className="portfolio-button cursor-pointer bg-[#030712] text-white [color-scheme:dark]"
-          >
-            <option value="pt" lang="pt-BR">Português (Brasil)</option>
-            <option value="en" lang="en">English</option>
-          </select>
+          <div className="relative">
+            <select
+              aria-label={isEnglish ? "Site language" : "Idioma do site"}
+              value={language}
+              onChange={(event) => changeLanguage(event.currentTarget.value === "en" ? "en" : "pt")}
+              className="portfolio-button portfolio-language cursor-pointer appearance-none bg-[#030712] text-white [color-scheme:dark]"
+            >
+              <option value="pt" lang="pt-BR">Português (Brasil)</option>
+              <option value="en" lang="en">English</option>
+            </select>
+            <ChevronDown aria-hidden="true" size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2" />
+          </div>
         </div>
       </header>
 
@@ -59,27 +63,9 @@ export default function App() {
             <p className="mt-5 text-xl font-semibold text-blue-200 sm:text-2xl">{copy.role}</p>
             <p className="mt-5 max-w-xl leading-relaxed text-gray-300">{copy.intro}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href={`/resumes/fernando-almeida-${language}.pdf`} download className="portfolio-button bg-blue-600 hover:bg-blue-500">{copy.download}</a>
+              <a href={`/resumes/fernando-almeida-${language}.pdf`} download={copy.resumeFilename} className="portfolio-button bg-blue-600 hover:bg-blue-500">{copy.download}</a>
               <a href="#projects" className="portfolio-button">{copy.seeProjects}</a>
             </div>
-            <details className="mt-4 max-w-lg">
-              <summary className="w-fit cursor-pointer text-sm text-blue-300">{copy.otherResumes}</summary>
-              <table className="mt-3 text-left text-sm text-gray-300">
-                <thead><tr><th scope="col">{copy.profile}</th><th scope="col">PT</th><th scope="col">EN</th></tr></thead>
-                <tbody>
-                  {copy.resumes.map(([variant, label]) => (
-                    <tr key={variant}>
-                      <th scope="row" className="py-2 pr-4 font-medium">{label}</th>
-                      {(["pt", "en"] as const).map((locale) => (
-                        <td key={locale} className="pr-4">
-                          <a className="portfolio-link" href={`/resumes/fernando-almeida-${locale}${variant ? `-${variant}` : ""}.pdf`} download aria-label={`${label} · ${locale === "pt" ? "Português" : "English"} (PDF)`}>PDF</a>
-                        </td>
-                      ))}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </details>
           </div>
           <aside className="portfolio-card">
             <h2 className="text-xl font-semibold">{copy.highlightsLabel}</h2>
