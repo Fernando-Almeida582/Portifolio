@@ -15,12 +15,12 @@ export default function App() {
     document.querySelector('meta[name="description"]')?.setAttribute("content", copy.intro);
   }, [copy, isEnglish]);
 
-  function changeLanguage() {
+  function changeLanguage(nextLanguage: keyof typeof content) {
     const url = new URL(window.location.href);
-    if (isEnglish) url.searchParams.delete("lang");
+    if (nextLanguage === "pt") url.searchParams.delete("lang");
     else url.searchParams.set("lang", "en");
     window.history.replaceState(null, "", url);
-    setLanguage(isEnglish ? "pt" : "en");
+    setLanguage(nextLanguage);
   }
 
   const links = [
@@ -40,9 +40,15 @@ export default function App() {
           <nav aria-label={copy.navigation} className="order-last flex w-full flex-wrap gap-x-4 gap-y-2 text-sm text-gray-300 sm:order-none sm:w-auto">
             {links.map(([id, label]) => <a key={id} href={`#${id}`} className="hover:text-blue-300">{label}</a>)}
           </nav>
-          <button type="button" onClick={changeLanguage} lang={isEnglish ? "pt-BR" : "en"} className="portfolio-button">
-            {isEnglish ? "Português" : "English"}
-          </button>
+          <select
+            aria-label={isEnglish ? "Site language" : "Idioma do site"}
+            value={language}
+            onChange={(event) => changeLanguage(event.currentTarget.value === "en" ? "en" : "pt")}
+            className="portfolio-button cursor-pointer bg-[#030712] text-white [color-scheme:dark]"
+          >
+            <option value="pt" lang="pt-BR">Português (Brasil)</option>
+            <option value="en" lang="en">English</option>
+          </select>
         </div>
       </header>
 
