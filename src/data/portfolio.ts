@@ -131,7 +131,7 @@ export const content = {
         role: "Desenvolvedor de Sistemas",
         date: "Set 2022 · atual",
         bullets: [
-          ["Aplicativo financeiro", "Desenvolvi funcionalidades com Flutter, BLoC e C#/.NET e contribuí para APIs REST de operações bancárias e identidade. Publiquei o app na Google Play e na App Store e integrei Firebase Analytics, Remote Config e notificações push. O app inclui autenticação biométrica, armazenamento seguro de tokens e verificação de identidade com OCR e prova de vida."],
+          ["Aplicativo financeiro", "Desenvolvi funcionalidades com Flutter, BLoC e C#/.NET e contribuí para APIs REST de operações bancárias e identidade. Publiquei o app na Google Play e na App Store e integrei Firebase Analytics, Remote Config e notificações push. O app usa Shorebird para distribuir correções de código e inclui autenticação biométrica, armazenamento seguro de tokens e verificação de identidade com OCR e prova de vida."],
           ["Operações de campo e uso offline", "Implementei persistência local, cache e sincronização em segundo plano para manter funcionalidades disponíveis com conexão instável. O app integra leitura de QR Code, SQLite e APIs .NET para ordens de serviço, inspeções e inventário."],
           ["Assistência de escrita com IA", "Implementei suporte a DOM e Shadow DOM para aplicar sugestões de escrita em campos editáveis. A solução inclui uma extensão de navegador, um painel em React e TypeScript e uma API ASP.NET Core com PostgreSQL."],
           ["Integrações e relatórios", "Identifiquei uma incompatibilidade na integração com uma API REST que impedia a exibição de dados em um relatório operacional. Documentei consultas e o cálculo de indicadores de atendimento."],
@@ -153,7 +153,7 @@ export const content = {
     source: "Código no GitHub",
     skillsLabel: "Competências",
     skills: [
-      ["Mobile", "Flutter · Dart · BLoC · Firebase · SQLite", "Desenvolvimento multiplataforma para Android e iOS, publicação na Google Play e na App Store e uso offline com armazenamento local e sincronização."],
+      ["Mobile", "Flutter · Dart · BLoC · Firebase · SQLite · Shorebird", "Desenvolvimento para Android e iOS, publicação na Google Play e na App Store, code push com Shorebird e sincronização offline."],
       ["Backend e integrações", ".NET · C# · REST · Swagger/OpenAPI · Postman", "Implementação de funcionalidades .NET e diagnóstico de incompatibilidades em integrações com APIs."],
       ["Web", "React · TypeScript · Tailwind CSS · DOM", "Interfaces de e-commerce e suporte a Shadow DOM em uma extensão para Chrome e Edge."],
       ["Testes e diagnóstico", "Cypress · Moropo · Postman · Sentry", "Automação de testes web, mobile e de backend e investigação de falhas em produção."],
@@ -186,7 +186,7 @@ export const content = {
         role: "Software Developer",
         date: "Sep 2022 · present",
         bullets: [
-          ["Financial app", "Built features with Flutter, BLoC, and C#/.NET and contributed to REST APIs for banking operations and identity. Published the app on Google Play and the App Store and integrated Firebase Analytics, Remote Config, and push notifications. The app includes biometric authentication, secure token storage, and identity verification with OCR and liveness detection."],
+          ["Financial app", "Built features with Flutter, BLoC, and C#/.NET and contributed to REST APIs for banking operations and identity. Published the app on Google Play and the App Store and integrated Firebase Analytics, Remote Config, and push notifications. The app uses Shorebird to deliver code patches and includes biometric authentication, secure token storage, and identity verification with OCR and liveness detection."],
           ["Field operations and offline use", "Implemented local persistence, caching, and background synchronization to keep features available on unreliable connections. The app uses QR code scanning, SQLite, and .NET APIs for work orders, inspections, and inventory."],
           ["AI writing assistance", "Implemented DOM and Shadow DOM support to apply writing suggestions in editable fields. The solution includes a browser extension, a React and TypeScript dashboard, and an ASP.NET Core API backed by PostgreSQL."],
           ["Integrations and reporting", "Identified a REST API integration mismatch that prevented data from appearing in an operational report. Documented queries and how to calculate customer service metrics."],
@@ -208,7 +208,7 @@ export const content = {
     source: "Code on GitHub",
     skillsLabel: "Skills",
     skills: [
-      ["Mobile", "Flutter · Dart · BLoC · Firebase · SQLite", "Cross-platform development for Android and iOS, publishing on Google Play and the App Store, and offline use through local storage and synchronization."],
+      ["Mobile", "Flutter · Dart · BLoC · Firebase · SQLite · Shorebird", "Cross-platform Android and iOS development, publishing on Google Play and the App Store, code push with Shorebird, and offline sync."],
       ["Backend and integrations", ".NET · C# · REST · Swagger/OpenAPI · Postman", "Built .NET features and diagnosed API integration mismatches."],
       ["Web", "React · TypeScript · Tailwind CSS · DOM", "E-commerce interfaces and Shadow DOM support in a Chrome and Edge extension."],
       ["Testing and troubleshooting", "Cypress · Moropo · Postman · Sentry", "Automated tests across web, mobile, and backend workflows and investigated production issues."],
