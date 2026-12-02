@@ -116,6 +116,12 @@ export default function App() {
                     {project.images.map((image) => <img key={image.src.pt} src={image.src[language]} alt={image.alt[language]} loading="lazy" className="h-auto w-full max-w-xl rounded-lg border border-white/10" />)}
                   </div>
                 )}
+                {project.macPreview && (
+                  <figure className="mt-4">
+                    <img src={project.macPreview.src[language]} alt="" loading="lazy" className="h-auto w-full max-w-xl rounded-lg border border-white/10" />
+                    <figcaption className="mt-2 text-sm text-gray-400">{project.macPreview.caption[language]}</figcaption>
+                  </figure>
+                )}
                 <p className="mt-4 text-sm text-blue-200">{project.technologies}</p>
                 <div className="mt-auto flex flex-wrap gap-x-5 gap-y-2 pt-4">
                   <a href={project.repository} target="_blank" rel="noopener noreferrer" className="portfolio-link">{copy.source} <span className="sr-only">{project.name}</span></a>

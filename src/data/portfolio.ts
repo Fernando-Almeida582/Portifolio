@@ -8,6 +8,7 @@ type Project = {
   technologies: string;
   repository: string;
   images: { src: Translation; alt: Translation }[];
+  macPreview?: { src: Translation; caption: Translation };
   demo?: { src: Translation; poster: Translation; title: Translation };
   downloads: { url: string; label: Translation }[];
 };
@@ -34,31 +35,41 @@ export const projects: Project[] = [
   {
     name: "Central de OS",
     description: {
-      pt: "Aplicativo desktop para Windows que organiza ordens de serviço, clientes, equipamentos e técnicos. Tem painel de acompanhamento, histórico de alterações, impressão de ordens e backups locais em SQLite.",
-      en: "Windows desktop app for managing work orders, customers, equipment, and technicians. It includes a dashboard, change history, printable service orders, and local SQLite backups.",
+      pt: "Aplicativo desktop para Windows e macOS que organiza ordens de serviço, clientes, equipamentos e técnicos. Tem painel de acompanhamento, histórico, impressão de ordens e backups locais em SQLite.",
+      en: "Desktop app for Windows and macOS for managing work orders, customers, equipment, and technicians. It includes a dashboard, change history, printable orders, and local SQLite backups.",
     },
-    technologies: "C# · .NET · Windows Forms · SQLite",
+    technologies: "C# · .NET · Windows Forms · Swift · SwiftUI · SQLite",
     repository: github + "/central-de-os",
     images: [
       { src: { pt: "/projects/sistemaos-dashboard-pt.webp", en: "/projects/sistemaos-dashboard-en.webp" }, alt: { pt: "Painel da Central de OS com indicadores e ordens de serviço fictícias", en: "Central de OS dashboard with key figures and sample work orders" } },
       { src: { pt: "/projects/sistemaos-orders-pt.webp", en: "/projects/sistemaos-orders-en.webp" }, alt: { pt: "Lista de ordens de serviço fictícias com cliente, equipamento, status e prioridade", en: "Sample work order list with customers, equipment, status, and priority" } },
     ],
+    macPreview: {
+      src: { pt: "/projects/central-de-os-macos-pt.webp", en: "/projects/central-de-os-macos-en.webp" },
+      caption: { pt: "macOS · Prévia ilustrativa do painel SwiftUI", en: "macOS · Illustration of the SwiftUI dashboard" },
+    },
     downloads: [
-      { url: github + "/central-de-os/releases/latest", label: { pt: "Baixar para Windows", en: "Download for Windows" } },
+      { url: github + "/central-de-os/releases/tag/v1.0.5", label: { pt: "Windows 1.0.5", en: "Windows 1.0.5" } },
+      { url: github + "/central-de-os/releases/tag/macos-v0.1.0-preview.1", label: { pt: "macOS 0.1.0 (prévia)", en: "macOS 0.1.0 (preview)" } },
     ],
   },
   {
     name: "MiniBar",
     description: {
-      pt: "Widget de mídia para a barra de tarefas do Windows, com controles de reprodução, letras sincronizadas e indicadores de bateria. O projeto inclui uma edição WPF e uma migração nativa para Rust.",
-      en: "Windows taskbar media widget with playback controls, synchronized lyrics, and battery indicators. Includes a WPF edition and a native Rust port.",
+      pt: "Widget de mídia com controles de reprodução, letras sincronizadas e indicadores de bateria. No Windows, tem edição estável em WPF e prévia em Rust com barra de progresso arrastável. No Mac, tem edição nativa para o desktop e a barra de menus.",
+      en: "Media widget with playback controls, synchronized lyrics, and battery indicators. Windows has a stable WPF edition and a Rust preview with a draggable seek bar. The native Mac edition supports the desktop and menu bar.",
     },
-    technologies: "C# · .NET · WPF · Rust · Win32",
+    technologies: "C# · .NET · WPF · Rust · Win32 · Swift · AppKit · SwiftUI",
     repository: github + "/MiniBar",
     images: [{ src: { pt: "/projects/minibar.webp", en: "/projects/minibar-en.webp" }, alt: { pt: "MiniBar com capa, título e controles de reprodução em uma sessão de mídia de teste", en: "MiniBar showing the track title, playback controls, and battery indicator in a test session" } }],
+    macPreview: {
+      src: { pt: "/projects/minibar-macos.webp", en: "/projects/minibar-macos.webp" },
+      caption: { pt: "macOS · Imagens oficiais dos layouts horizontal e vertical da prévia 0.1.3", en: "macOS · Official horizontal and vertical layout images from preview 0.1.3" },
+    },
     downloads: [
-      { url: github + "/MiniBar/releases/tag/v1.5.6", label: { pt: ".NET estável", en: ".NET stable" } },
-      { url: github + "/MiniBar/releases/tag/v2.0.8", label: { pt: "Rust pré-release", en: "Rust pre-release" } },
+      { url: github + "/MiniBar/releases/tag/v1.5.6", label: { pt: "Windows .NET 1.5.6", en: "Windows .NET 1.5.6" } },
+      { url: github + "/MiniBar/releases/tag/v2.0.12", label: { pt: "Windows Rust 2.0.12 (prévia)", en: "Windows Rust 2.0.12 (preview)" } },
+      { url: github + "/MiniBar/releases/tag/macos-v0.1.10-preview.1", label: { pt: "macOS 0.1.10 (prévia)", en: "macOS 0.1.10 (preview)" } },
     ],
   },
   {
@@ -79,18 +90,25 @@ export const projects: Project[] = [
   {
     name: "Anotador de Tela",
     description: {
-      pt: "Aplicativo para desenhar sobre janelas, salvar capturas e gravar a tela com as anotações visíveis.",
-      en: "Windows application for drawing over other windows, saving screenshots, and recording the screen with annotations visible.",
+      pt: "Aplicativo para Windows e macOS que permite desenhar sobre janelas, salvar capturas e gravar a tela com as anotações visíveis. A prévia para Mac usa ScreenCaptureKit para gravar em MP4.",
+      en: "App for Windows and macOS that lets you draw over other windows, save screenshots, and record the screen with annotations visible. The Mac preview records MP4 using ScreenCaptureKit.",
     },
-    technologies: "C# · .NET · WPF",
+    technologies: "C# · .NET · WPF · Swift · SwiftUI · ScreenCaptureKit",
     repository: github + "/anotador-de-tela",
     images: [],
+    macPreview: {
+      src: { pt: "/projects/anotador-macos-pt.webp", en: "/projects/anotador-macos-en.webp" },
+      caption: { pt: "macOS · Prévia ilustrativa da barra de ferramentas e do desenho sobre uma janela", en: "macOS · Illustration of the toolbar and drawing over a window" },
+    },
     demo: {
       src: { pt: "/projects/anotador-demo.mp4", en: "/projects/anotador-demo-en.mp4" },
       poster: { pt: "/projects/anotador-demo.webp", en: "/projects/anotador-demo-en.webp" },
       title: { pt: "Demonstração de anotações em uma tela de exemplo", en: "Annotation demo on a sample screen" },
     },
-    downloads: [{ url: github + "/anotador-de-tela/releases/latest", label: { pt: "Baixar para Windows", en: "Download for Windows" } }],
+    downloads: [
+      { url: github + "/anotador-de-tela/releases/tag/v0.10.0", label: { pt: "Windows 0.10.0", en: "Windows 0.10.0" } },
+      { url: github + "/anotador-de-tela/releases/tag/macos-v0.1.0-preview.1", label: { pt: "macOS 0.1.0 (prévia)", en: "macOS 0.1.0 (preview)" } },
+    ],
   },
   {
     name: "XChat",
