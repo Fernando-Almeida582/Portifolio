@@ -65,8 +65,8 @@ export const projects: Project[] = [
     name: "Meu Diário Alimentar",
     featured: true,
     description: {
-      pt: "Diário de refeições com interface Web em React e app Flutter. Permite registrar refeições manualmente ou revisar estimativas do Gemini antes de salvar, além de acompanhar calorias, proteínas, carboidratos e gorduras por período.",
-      en: "Food diary with a React web interface and a Flutter app. Log meals manually or review Gemini estimates before saving, and track calories, protein, carbs, and fat over time.",
+      pt: "Diário de refeições com interface Web em React e app Flutter para Android e iOS. Permite registrar refeições manualmente ou revisar estimativas do Gemini antes de salvar, além de acompanhar calorias, proteínas, carboidratos e gorduras por período.",
+      en: "Food diary with a React web interface and a Flutter app for Android and iOS. Log meals manually or review Gemini estimates before saving, and track calories, protein, carbs, and fat over time.",
     },
     technologies: "React · Vite · Flutter · Dart · Firebase · Gemini",
     repository: github + "/meu-diario-alimentar",
@@ -95,8 +95,8 @@ export const projects: Project[] = [
   {
     name: "XChat",
     description: {
-      pt: "Protótipo de interface Flutter com lista de conversas e tela de mensagens, desenvolvido como estudo de componentização e responsividade.",
-      en: "Flutter UI prototype with a conversation list and message screen, built to practice component design and responsive layouts.",
+      pt: "Protótipo de interface multiplataforma em Flutter com lista de conversas e tela de mensagens, desenvolvido como estudo de componentização e responsividade.",
+      en: "Cross-platform Flutter UI prototype with a conversation list and message screen, built to practice component design and responsive layouts.",
     },
     technologies: "Dart · Flutter · Material Design",
     repository: github + "/XChat",
@@ -113,7 +113,7 @@ export const content = {
     title: "Fernando Almeida | Desenvolvedor Flutter e .NET",
     navigation: "Navegação principal",
     role: "Desenvolvedor de Software | Flutter e .NET",
-    intro: "Tenho mais de quatro anos de experiência em desenvolvimento de software, com atuação em aplicativos Flutter para Android e iOS e backend .NET. Publiquei na Google Play o app de uma instituição financeira digital na Argentina e trabalhei com sincronização offline, integração de APIs e diagnóstico de falhas em produção.",
+    intro: "Tenho mais de quatro anos de experiência em desenvolvimento de software, com atuação em desenvolvimento multiplataforma com Flutter para Android e iOS e backend .NET. Publiquei o app de uma instituição financeira digital na Argentina na Google Play e na App Store e trabalhei com sincronização offline, integração de APIs e diagnóstico de falhas em produção.",
     download: "Baixar currículo",
     resumeFilename: "Fernando Almeida - Currículo.pdf",
     seeProjects: "Ver projetos",
@@ -131,7 +131,7 @@ export const content = {
         role: "Desenvolvedor de Sistemas",
         date: "Set 2022 · atual",
         bullets: [
-          ["Aplicativo financeiro", "Desenvolvi funcionalidades com Flutter, BLoC e C#/.NET e contribuí para APIs REST de operações bancárias e identidade. Publiquei o app na Google Play e integrei Firebase Analytics, Remote Config e notificações push. O app inclui autenticação biométrica, armazenamento seguro de tokens e verificação de identidade com OCR e prova de vida."],
+          ["Aplicativo financeiro", "Desenvolvi funcionalidades com Flutter, BLoC e C#/.NET e contribuí para APIs REST de operações bancárias e identidade. Publiquei o app na Google Play e na App Store e integrei Firebase Analytics, Remote Config e notificações push. O app inclui autenticação biométrica, armazenamento seguro de tokens e verificação de identidade com OCR e prova de vida."],
           ["Operações de campo e uso offline", "Implementei persistência local, cache e sincronização em segundo plano para manter funcionalidades disponíveis com conexão instável. O app integra leitura de QR Code, SQLite e APIs .NET para ordens de serviço, inspeções e inventário."],
           ["Assistência de escrita com IA", "Implementei suporte a DOM e Shadow DOM para aplicar sugestões de escrita em campos editáveis. A solução inclui uma extensão de navegador, um painel em React e TypeScript e uma API ASP.NET Core com PostgreSQL."],
           ["Integrações e relatórios", "Identifiquei uma incompatibilidade na integração com uma API REST que impedia a exibição de dados em um relatório operacional. Documentei consultas e o cálculo de indicadores de atendimento."],
@@ -153,7 +153,7 @@ export const content = {
     source: "Código no GitHub",
     skillsLabel: "Competências",
     skills: [
-      ["Mobile", "Flutter · Dart · BLoC · Firebase · SQLite", "Desenvolvimento para Android e iOS, publicação na Google Play e uso offline com armazenamento local e sincronização."],
+      ["Mobile", "Flutter · Dart · BLoC · Firebase · SQLite", "Desenvolvimento multiplataforma para Android e iOS, publicação na Google Play e na App Store e uso offline com armazenamento local e sincronização."],
       ["Backend e integrações", ".NET · C# · REST · Swagger/OpenAPI · Postman", "Implementação de funcionalidades .NET e diagnóstico de incompatibilidades em integrações com APIs."],
       ["Web", "React · TypeScript · Tailwind CSS · DOM", "Interfaces de e-commerce e suporte a Shadow DOM em uma extensão para Chrome e Edge."],
       ["Testes e diagnóstico", "Cypress · Moropo · Postman · Sentry", "Automação de testes web, mobile e de backend e investigação de falhas em produção."],
@@ -168,7 +168,7 @@ export const content = {
     title: "Fernando Almeida | Flutter and .NET Developer",
     navigation: "Main navigation",
     role: "Software Developer | Flutter and .NET",
-    intro: "I have over four years of software development experience, including Flutter apps for Android and iOS and .NET backend development. I published an app for a digital financial institution in Argentina on Google Play and worked on offline synchronization, API integrations, and production troubleshooting.",
+    intro: "I have over four years of software development experience, including cross-platform Flutter apps for Android and iOS and .NET backend development. I published an app for a digital financial institution in Argentina on Google Play and the App Store, and worked on offline synchronization, API integrations, and production troubleshooting.",
     download: "Download résumé",
     resumeFilename: "Fernando Almeida - Resume.pdf",
     seeProjects: "View projects",
@@ -186,7 +186,7 @@ export const content = {
         role: "Software Developer",
         date: "Sep 2022 · present",
         bullets: [
-          ["Financial app", "Built features with Flutter, BLoC, and C#/.NET and contributed to REST APIs for banking operations and identity. Published the app on Google Play and integrated Firebase Analytics, Remote Config, and push notifications. The app includes biometric authentication, secure token storage, and identity verification with OCR and liveness detection."],
+          ["Financial app", "Built features with Flutter, BLoC, and C#/.NET and contributed to REST APIs for banking operations and identity. Published the app on Google Play and the App Store and integrated Firebase Analytics, Remote Config, and push notifications. The app includes biometric authentication, secure token storage, and identity verification with OCR and liveness detection."],
           ["Field operations and offline use", "Implemented local persistence, caching, and background synchronization to keep features available on unreliable connections. The app uses QR code scanning, SQLite, and .NET APIs for work orders, inspections, and inventory."],
           ["AI writing assistance", "Implemented DOM and Shadow DOM support to apply writing suggestions in editable fields. The solution includes a browser extension, a React and TypeScript dashboard, and an ASP.NET Core API backed by PostgreSQL."],
           ["Integrations and reporting", "Identified a REST API integration mismatch that prevented data from appearing in an operational report. Documented queries and how to calculate customer service metrics."],
@@ -208,7 +208,7 @@ export const content = {
     source: "Code on GitHub",
     skillsLabel: "Skills",
     skills: [
-      ["Mobile", "Flutter · Dart · BLoC · Firebase · SQLite", "Android and iOS development, Google Play publishing, and offline use through local storage and synchronization."],
+      ["Mobile", "Flutter · Dart · BLoC · Firebase · SQLite", "Cross-platform development for Android and iOS, publishing on Google Play and the App Store, and offline use through local storage and synchronization."],
       ["Backend and integrations", ".NET · C# · REST · Swagger/OpenAPI · Postman", "Built .NET features and diagnosed API integration mismatches."],
       ["Web", "React · TypeScript · Tailwind CSS · DOM", "E-commerce interfaces and Shadow DOM support in a Chrome and Edge extension."],
       ["Testing and troubleshooting", "Cypress · Moropo · Postman · Sentry", "Automated tests across web, mobile, and backend workflows and investigated production issues."],
