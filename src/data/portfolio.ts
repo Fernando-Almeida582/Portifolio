@@ -61,7 +61,10 @@ export const projects: Project[] = [
     },
     technologies: "C# · .NET · WPF · Rust · Win32 · Swift · AppKit · SwiftUI",
     repository: github + "/MiniBar",
-    images: [{ src: { pt: "/projects/minibar.webp", en: "/projects/minibar-en.webp" }, alt: { pt: "MiniBar com capa, título e controles de reprodução em uma sessão de mídia de teste", en: "MiniBar showing the track title, playback controls, and battery indicator in a test session" } }],
+    images: [
+      { src: { pt: "/projects/minibar-win-bar.png", en: "/projects/minibar-win-bar.png" }, alt: { pt: "MiniBar Windows (Rust) — barra horizontal", en: "MiniBar Windows (Rust) — horizontal bar" } },
+      { src: { pt: "/projects/minibar-win-card.png", en: "/projects/minibar-win-card.png" }, alt: { pt: "MiniBar Windows (Rust) — card vertical", en: "MiniBar Windows (Rust) — vertical card" } },
+    ],
     macPreview: {
       src: { pt: "/projects/minibar-macos.webp", en: "/projects/minibar-macos.webp" },
       caption: { pt: "macOS · Imagens oficiais dos layouts horizontal e vertical da prévia 0.1.3", en: "macOS · Official horizontal and vertical layout images from preview 0.1.3" },
